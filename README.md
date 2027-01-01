@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="images/icon.png" width="88" alt="XMR Radio Broadcaster icon">
+
 # XMR Radio Broadcaster
 
 **A standalone Windows radio studio for the GTA World community.**
@@ -10,6 +12,12 @@
 
 [**Download the verified EXE**](https://github.com/xenacy/XMR-Radio-Downloads/releases/latest) · [Join the Discord community](https://discord.gg/DNGESxPJS)
 
+No separate FFmpeg, Cloudflared, VB-Cable or BUTT installation required.
+
+<img src="images/on-air.png" width="350" alt="XMR broadcast studio with demonstration Icecast settings"> <img src="images/finder.png" width="350" alt="XMR station finder with fictional example entries">
+
+*Actual app interface with demonstration settings and fictional station entries.*
+
 </div>
 
 ## Latest version: v0.2.0
@@ -18,6 +26,15 @@
 - Minimise to the Windows system tray while broadcasting.
 - Find GTA World stations, check approval, view connection status and copy privacy-conscious diagnostic logs.
 - Receive a warning when a connected broadcast has no detectable audio for 10 seconds.
+- Choose 96 or 128 kbps broadcast quality, with per-app audio and optional local monitor volume.
+- Receive automatic update notifications and see a readable manual update-check result.
+
+<details>
+<summary>Monitor volume</summary>
+
+<img src="images/monitor-volume.png" width="680" alt="Optional local monitor volume slider">
+
+</details>
 
 **Live broadcast and in-game GTA World radio playback tested successfully by the developer.**
 
@@ -36,6 +53,13 @@
 5. Press **Start Broadcasting** and wait for **Connected**. Test the link and listen to confirm audio.
 
 To register a new GTA World station, check the current [XM Radio UCP requirements](https://ucp.gta.world/en/xmr), including eligible Gold or Platinum Donator status. The [GTA World donation page](https://ucp.gta.world/en/funds/redeem) provides information if needed. Submit your direct listening URL only once, wait for staff approval, then use your approved station ID in-game. To look up an existing station ID, use **Find station** without registering your own.
+
+<details>
+<summary>Station setup and approval preview</summary>
+
+<img src="images/approval.png" width="350" alt="Station approval section using example settings">
+
+</details>
 
 ## Security and verification
 
