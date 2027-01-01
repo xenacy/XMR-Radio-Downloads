@@ -78,3 +78,9 @@ Use official downloads only. Check the file in PowerShell using the command belo
 Join the [official XMR community Discord](https://discord.gg/DNGESxPJS) for the setup video, announcements, FAQ and bug reports. Never share station passwords or other credentials in support messages.
 
 XMR Radio Broadcaster is an unofficial community-made tool, not affiliated with or endorsed by GTA World or Rockstar Games. This repository contains verified packaged downloads and setup information only.
+
+## Copyright and usage
+
+© 2027 xenacy. All rights reserved in the original XMR Radio Broadcaster materials, except where otherwise stated.
+
+XMR Radio Broadcaster is free to download and use. The source code is not publicly licensed for reuse. Please do not rebrand, redistribute modified copies, or resell the application without permission, except as otherwise permitted by applicable law or third-party licences. Third-party names and marks remain the property of their respective owners.
